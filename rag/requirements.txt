@@ -1,0 +1,20 @@
+# core
+numpy>=1.26
+pydantic>=2.6
+pyyaml>=6.0
+requests>=2.31
+# corpus
+mwparserfromhell>=0.6.4   # Wikipedia wikitext -> plain text
+pypdf>=4.0                # PDF uploads
+# retrieval
+scikit-learn>=1.4         # TF-IDF
+bm25s>=0.2                # BM25
+faiss-cpu>=1.8            # Flat and HNSW vector indexes
+sentence-transformers>=3.0
+torch>=2.2
+# UI and tests
+streamlit>=1.40
+pandas>=2.0
+pytest>=8.0
+# optional: Hugging Face fallback corpus (wiki.backend = hf)
+# datasets>=2.19

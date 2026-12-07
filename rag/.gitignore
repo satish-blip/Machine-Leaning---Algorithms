@@ -1,0 +1,6 @@
+data/
+indexes/
+runs/
+configs/my_*.yaml
+__pycache__/
+.pytest_cache/
